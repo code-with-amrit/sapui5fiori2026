@@ -1,0 +1,6 @@
+{
+    "sap.app":{
+        "id": "ey.fin.ap",
+        "type": "application"
+    }
+}

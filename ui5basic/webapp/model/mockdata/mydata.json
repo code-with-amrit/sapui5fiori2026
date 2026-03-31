@@ -1,0 +1,52 @@
+{
+		                    "empStr" : {
+					                "empId" : 1001,
+					                "empName" : "Abhishek",      
+					                "salary" : 1400,
+					                "currency" : "USD",
+                                    "read_only": true
+		                    },
+		                    "empTab" : [
+					            {
+						            "empId" : 1001,
+						            "empName" : "Abhishek",
+						            "salary" : 1400,                 
+						            "currency" : "USD",
+									"smoker": true,
+									"mStat": "M",
+									"gender": "https://www.freeiconspng.com/thumbs/male-icon/male-icon-32.png",
+									"rating": 4
+
+					            },
+					            {
+						            "empId" : 1002,
+						            "empName" : "Mudita",    
+						            "salary" : 2000,
+						            "currency" : "USD",
+									"smoker": false,
+									"mStat": "S",
+									"gender": "https://cdn-icons-png.flaticon.com/512/4042/4042326.png",
+									"rating": 5
+					            },
+					            {
+						            "empId" : 1003,
+						            "empName" : "Sumit",
+						            "salary" : 2100,
+						            "currency" : "EUR",
+									"smoker": false,
+									"mStat": "S",
+									"gender": "https://www.freeiconspng.com/thumbs/male-icon/male-icon-32.png",
+									"rating": 4
+					            },
+					            {
+						            "empId" : 1004,
+						            "empName" : "Shreya",
+						            "salary" : 4500,
+						            "currency" : "AED",
+									"smoker": true,
+									"mStat": "M",
+									"gender": "https://cdn-icons-png.flaticon.com/512/4042/4042326.png",
+									"rating": 3
+					            }																			
+		                ]
+}

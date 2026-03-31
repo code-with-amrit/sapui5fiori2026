@@ -1,0 +1,7 @@
+<mvc:View xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m"
+    controllerName="ey.fin.ap.controller.App">
+
+<!-- App container control which will include the other views inside it -->
+<App id="idAppCon"></App>
+
+</mvc:View>

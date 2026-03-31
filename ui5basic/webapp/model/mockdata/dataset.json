@@ -1,0 +1,29 @@
+{
+		                    "empStr" : {
+					                "empId" : 7000,
+					                "empName" : "Tyrion",      
+					                "salary" : 45000,
+					                "currency" : "EUR",
+                                    "read_only": true
+		                    },
+		                    "empTab" : [
+					            {
+						            "empId" : 7001,
+						            "empName" : "John Snow",
+						            "salary" : 1400,                 
+						            "currency" : "USD"
+					            },
+					            {
+						            "empId" : 7002,
+						            "empName" : "Daenerys",    
+						            "salary" : 2000,
+						            "currency" : "INR"
+					            },
+					            {
+						            "empId" : 7003,
+						            "empName" : "Cersei",
+						            "salary" : 2100,
+						            "currency" : "EUR"
+					            }										
+		                ]
+}

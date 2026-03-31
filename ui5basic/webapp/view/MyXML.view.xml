@@ -1,0 +1,102 @@
+<alex:View xmlns:alex="sap.ui.core.mvc" xmlns="sap.m"
+    xmlns:f="sap.ui.layout.form"
+    xmlns:t="sap.ui.table"
+    xmlns:core="sap.ui.core"
+    controllerName="doremon.controller.Main">
+
+<!-- Table Control -->
+    <t:Table id="idEmpTable" rows="{/empTab}" visibleRowCount="5" selectionMode="Single"
+       rowSelectionChange="onSelectRow">
+       <t:extension>
+            <Toolbar >
+                <Button text="Add New Column" press="onAddNewColumn"></Button>
+                <Button text="Approve" press="onApprove"></Button>
+                <Button text="Reject" press="onReject"></Button>
+            </Toolbar>
+       </t:extension>  
+        <t:columns>
+            <t:Column label="{i18n>XFLD_EMPID}">
+                <t:template>
+                    <Text text="{empId}"></Text>
+                </t:template>
+            </t:Column>
+            <t:Column label="{i18n>XFLD_EMPNAME}">
+                <t:template>
+                    <Input value="{path: 'empName',
+                    formatter: '.oFormatter.convertToLarge'}"></Input>
+                </t:template>
+            </t:Column>
+            <t:Column label="{i18n>XFLD_SALARY}">
+                <t:template>                
+                    <!-- <HBox >
+                        <Text class="sapUiTinyMarginEnd" text="{salary}"></Text>
+                        <Text text="{currency}"></Text>
+                    </HBox> -->
+                    <Text text="{ parts: [{path: 'salary'},{path: 'currency'}],
+                    formatter: '.oFormatter.formatMyAmount'}"></Text>
+                </t:template>
+            </t:Column>
+            <!-- <t:Column label="{i18n>XFLD_CURR}"></t:Column> -->
+            <t:Column label="{i18n>XFLD_SMK}">
+                <t:template>
+                    <CheckBox selected="{smoker}"></CheckBox>
+                </t:template>
+            </t:Column>
+            <t:Column label="{i18n>XCOL_MSTAT}">
+                <t:template>
+                <!-- Select Control is used for drop down in SAP Ui5 -->
+                        <Select selectedKey="{mStat}">
+                            <core:Item key="M" text="Married"></core:Item>
+                            <core:Item key="S" text="Single"></core:Item>
+                            <core:Item key="U" text="Undisclosed"></core:Item>
+                        </Select>
+                </t:template>
+            </t:Column>
+            <t:Column label="{i18n>XCOL_GENDER}">
+                <t:template>
+                    <Image src="{gender}" width="50px" height="50px"></Image>
+                </t:template>
+            </t:Column>
+            <t:Column label="{i18n>XCOL_RATE}">
+                <t:template>
+                <!-- Rating Indicator is given Ui5 Framework to showcase the ratings -->
+                    <RatingIndicator value="{rating}"></RatingIndicator>
+                </t:template>
+            </t:Column>
+        </t:columns>
+    </t:Table>
+
+    <!-- <Input id="idZkas"></Input> -->
+    <!-- Creating a Form in XML View -->
+    <f:SimpleForm  id="myForm" editable="true">
+        <f:title>
+        <!-- Label for my Simple Form in Ui5 -->
+            <core:Title text="Employee Details"></core:Title>
+        </f:title>
+        <f:content> 
+                <Label text="{i18n>XFLD_EMPID}"></Label>
+                <Input id="idEmpId" width="180px" value="{empId}" ></Input>
+                <Label text="{i18n>XFLD_EMPNAME}"></Label>
+                <Input id="idEmpName" width="200px" value="{path: 'empName',
+                formatter: '.oFormatter.convertToLarge'}" ></Input>
+                <Label text="{i18n>XFLD_SALARY}"></Label>
+                <Input id="idSalary" width="150px" value="{salary}"></Input>
+                <Label text="{i18n>XFLD_CURR}"></Label>
+                <Input id="idCurr" width="100px" value="{currency}" ></Input>
+                <Label text="{i18n>XFLD_SMK}"></Label>
+                <CheckBox id="idSmk" select="onSelect" ></CheckBox>
+        
+        </f:content>
+    
+    </f:SimpleForm>
+
+
+
+
+    <Button text="{i18n>XBUT_CLICK}" icon="sap-icon://co" press="onClick"></Button>
+    <Button text="{i18n>XBUT_CHANGE}" icon="sap-icon://print" press="onShow"></Button>  
+    <Button text="{i18n>XBUT_PRINT}" icon="sap-icon://print" press="onPrint"></Button>  
+    <Button text="{i18n>XBUT_FLIP}" icon="sap-icon://action" press="onFlipFlop"></Button>   
+    <Button text="{i18n>XBUT_STATE}" icon="sap-icon://print" press="onChangeState"></Button>     
+
+</alex:View>

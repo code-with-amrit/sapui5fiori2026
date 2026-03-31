@@ -1,0 +1,68 @@
+<mvc:View xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m"
+    controllerName="ey.fin.ap.controller.View1">
+
+
+    <Page title="View 1">
+        <headerContent>
+            <Button icon="sap-icon://action" press="onNext"></Button>
+        </headerContent>
+
+        <content>
+            <SearchField id="idSearch"></SearchField>
+            <List id="idList">
+                <items>
+                    <!-- When we want to only display the data to the users -->
+                    <DisplayListItem label="Apple"
+                        value="Best antiobiotic on our Planet">
+                    </DisplayListItem>
+                    <!-- Allow us to display the data in the top down approach -->
+                    <StandardListItem title="Pineapple"
+                    description="Rich in Vitamins for good and glowing skin"
+                    icon="https://png.pngtree.com/png-vector/20240906/ourmid/pngtree-realistic-pineapple-clipart-illustration-tropical-fruit-graphic-png-image_13764427.png"></StandardListItem>
+
+                    <!-- When we want to allow the user to enter the data in the field -->
+                    <InputListItem >
+                    <HBox  alignContent="Stretch" alignItems="Center">
+                        <Label text="How many cherries do you need?"></Label>
+                        <Input class="sapUiTinyMarginBegin" id="idQty" width="70px"></Input>
+                    </HBox>
+
+                    </InputListItem>
+                    <!-- Custom List Item -->
+                    <CustomListItem >
+                        <HBox alignContent="Stretch" alignItems="Center">
+                            <Image src="https://t3.ftcdn.net/jpg/06/27/59/86/360_F_627598620_vsEbW7NoveAhZuLs3P7FR3TTqTDgQla2.jpg" width="50px" height="50px"></Image>
+                            <Text text="Do you want home delivery for Litchi ?"></Text>
+                            <Switch ></Switch>
+                        </HBox>  
+                    </CustomListItem>
+
+                    <!-- To demonstrate the Business Objects -->
+                    <ObjectListItem title="Banana" intro="Rich in Potassium, restores the lectic Acid"
+                    number="120 INR" numberUnit="KG" icon="https://t3.ftcdn.net/jpg/00/09/08/54/360_F_9085486_EE5ha1cNDfYgSc23pWXLTwjyX0pP5zV9.jpg">
+                            <ObjectAttribute title="Color" text="Yellow"></ObjectAttribute>
+                            <ObjectAttribute title="Type" text="Peel Off"></ObjectAttribute>
+
+                            <firstStatus>
+                                <ObjectStatus text="Available" state="Success"></ObjectStatus>
+                            </firstStatus>
+                    </ObjectListItem>
+
+                    <!-- Used for Creating social media kinds of applications -->
+                    <FeedListItem icon="https://www.pmindia.gov.in/wp-content/uploads/2025/12/03.jpg" 
+                        sender="Narendra Modi" 
+                        text="Bhaiyo and Behno, I am coming to your city soon"
+                        timestamp="30th March"></FeedListItem>
+
+                    <!-- Action List Items -->
+                    <ActionListItem text="Order Now!" press="onNext"></ActionListItem>
+                </items>
+
+            </List>
+        </content>
+
+    </Page>
+
+
+
+</mvc:View>

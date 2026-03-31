@@ -1,0 +1,44 @@
+<html>
+    <head>
+
+        <!-- Bootstrap => code which we write to load the ui5 Framework from CDN -->
+        <script src="https://ui5.sap.com/resources/sap-ui-core.js"
+                data-sap-ui-libs="sap.m"
+                data-sap-ui-theme="sap_fiori_3_dark"
+                data-sap-ui-resource-roots='{
+                    "doremon":"./"  
+                
+                }'
+                data-sap-ui-bindingSyntax="complex"  
+        ></script>
+
+        <script>
+
+            //Create the object of the view
+            var oView = new sap.ui.view({
+                id: "idMain", //id of the view
+                viewName: "doremon.view.Main", //address of the view
+                type: "JS" //type of the view
+            })
+
+            //Create the object of the XML view
+            var oView2 = new sap.ui.view({
+                id: "idXML", //id of the view
+                viewName: "doremon.view.MyXML", //address of the view
+                type: "XML" //type of the view
+            })            
+ 
+
+            //place the view object on the DOM
+            oView2.placeAt("content"); 
+        </script>
+    </head>
+
+    <body class="sapUiBody">
+
+        <!-- Empty div where I will put my ui5 controls -->
+        <div id="content"></div>
+        <!-- <div id="ananya"></div> -->
+
+    </body>
+</html>

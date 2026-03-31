@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<data>
+    <empStr>
+          <empId>2000</empId>
+          <empName>Ananya</empName>
+          <salary>95000</salary>
+          <currency>EUR</currency>
+          <read_only>true</read_only>  
+    </empStr>
+    <empTab>
+        <row>
+            <empId>2001</empId>
+            <empName>Bilal</empName>
+            <salary>15000</salary>
+            <currency>AED</currency>              
+        </row>
+        <row>
+            <empId>2002</empId>
+            <empName>Yonis</empName>
+            <salary>9800</salary>
+            <currency>USD</currency>              
+        </row>    
+        <row>
+            <empId>2003</empId>
+            <empName>Taki</empName>
+            <salary>80000</salary>
+            <currency>EUR</currency>              
+        </row>
+        <row>
+            <empId>2004</empId>
+            <empName>Sofia</empName>
+            <salary>74000</salary>
+            <currency>USD</currency>              
+        </row>                    
+    </empTab>
+</data>

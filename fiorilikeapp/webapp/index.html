@@ -1,0 +1,34 @@
+<html>
+    <head>
+
+        <!-- Bootstrap => code which we write to load the ui5 Framework from CDN -->
+        <script src="https://ui5.sap.com/resources/sap-ui-core.js"
+                data-sap-ui-libs="sap.m"
+                data-sap-ui-theme="sap_fiori_3_dark"
+                data-sap-ui-resource-roots='{
+                    "ey.fin.ap":"./"  
+                
+                }'
+                data-sap-ui-bindingSyntax="complex"  
+        ></script>
+
+        <script>
+            //index.html will just be used to test the Component.
+            //All our actual code will start from Component.js
+            var oCompContainer = new sap.ui.core.ComponentContainer({
+                name: 'ey.fin.ap'
+            });
+
+            //place the view object on the DOM
+            oCompContainer.placeAt("content"); 
+        </script>
+    </head>
+
+    <body class="sapUiBody">
+
+        <!-- Empty div where I will put my ui5 controls -->
+        <div id="content"></div>
+        <!-- <div id="ananya"></div> -->
+
+    </body>
+</html>
