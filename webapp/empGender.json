@@ -1,0 +1,16 @@
+{
+    "secretOfGender": [
+                                   {
+                                          "key": "M",
+                                          "Value": "Male"
+                                   },
+                                   {
+                                          "key": "F",
+                                          "Value": "Female"
+                                   },
+                                   {
+                                          "key": "U",
+                                          "Value": "Undisclosed"
+                                   }
+                            ]
+}

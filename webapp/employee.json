@@ -1,0 +1,56 @@
+{
+    "empTab": [
+                                   {
+                                          "empId": 1001,
+                                          "empName": "Rahul",
+                                          "gender": "M",
+                                          "smoker": false,
+                                          "mStat": "S",
+                                          "salary": 34678,
+                                          "curr": "EUR",
+                                          "rating": 5
+                                   },
+                                   {
+                                          "empId": 1002,
+                                          "empName": "Sneha",
+                                          "gender": "F",
+                                          "smoker": false,
+                                          "mStat": "M",
+                                          "salary": 2500,
+                                          "curr": "AED",
+                                          "rating": 4
+                                   },
+                                   {
+                                          "empId": 1003,
+                                          "empName": "Nikhil",
+                                          "gender": "M",
+                                          "smoker": true,
+                                          "mStat": "S",
+                                          "salary": 1500,
+                                          "curr": "USD",
+                                          "rating": 2
+                                   },
+                                   {
+                                          "empId": 1004,
+                                          "empName": "Sumit",
+                                          "gender": "M",
+                                          "smoker": true,
+                                          "mStat": "S",
+                                          "salary":5678,
+                                          "curr": "EUR",
+                                          "rating": 3
+                                   },
+                                   {
+                                          "empId": 1005,
+                                          "empName": "Mudita",
+                                          "gender": "F",
+                                          "smoker": true,
+                                          "mStat": "S",
+                                          "salary": 2000,
+                                          "curr": "AED",
+                                          "rating": 3
+                                   }                                                                      
+                                   
+
+                            ]
+}

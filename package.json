@@ -1,0 +1,19 @@
+{
+  "name": "nodebasics",
+  "version": "1.0.0",
+  "description": "my first node js project to run js file",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "nodejs",
+    "ui5",
+    "amrit"
+  ],
+  "author": "amrit",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
